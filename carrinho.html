@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Minha sacola | VerriImports</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- Barra superior -->
+<div class="topbar">
+    FRETE GRÁTIS A PARTIR DE R$ 299 · 5% OFF NA PRIMEIRA COMPRA
+</div>
+
+<!-- Cabeçalho -->
+<header class="header">
+
+    <a class="brand" href="index.html">
+        VerriImports<span>.</span>
+    </a>
+
+    <form class="search" action="colecionadores.html">
+        <input
+                name="q"
+                placeholder="Busque sua próxima fragrância..."
+                aria-label="Buscar perfumes"
+        >
+    </form>
+
+    <div class="head-actions">
+        <a href="contato.html">
+            Atendimento
+        </a>
+
+        <a href="localizacao.html">
+            Loja
+        </a>
+
+        <a href="carrinho.html">
+            Sacola
+            <span data-cart-count>0</span>
+        </a>
+
+        <a href="conta.html">
+            Conta
+        </a>
+    </div>
+
+</header>
+
+<!-- Menu de navegação -->
+<nav class="nav">
+    <a href="index.html">HOME</a>
+    <a href="starwars.html">GUIA OLFATIVO</a>
+    <a href="colecionadores.html">PERFUMES</a>
+    <a href="novidades.html">NOVIDADES</a>
+</nav>
+
+<!-- Benefícios -->
+<div class="benefits">
+    <span>Curadoria especial</span>
+    <span>Pagamento seguro</span>
+    <span>Envio para todo o Brasil</span>
+    <span>Atendimento humanizado</span>
+</div>
+
+<!-- Conteúdo principal -->
+<main class="page-wrap">
+
+    <div class="page-intro">
+        <div class="eyebrow">SEUS FAVORITOS</div>
+
+        <h1 class="page-title">
+            Minha sacola
+        </h1>
+
+        <p class="muted">
+            Revise suas escolhas antes de continuar.
+        </p>
+    </div>
+
+    <!-- Produtos adicionados ao carrinho -->
+    <div id="cart-items"></div>
+
+    <!-- Total da compra -->
+    <div class="cart-total">
+        Total:
+        <span id="cart-total">R$ 0,00</span>
+    </div>
+
+    <!-- Finalização do pedido -->
+    <div style="text-align:right">
+        <button class="btn" id="checkout">
+            FINALIZAR PEDIDO
+        </button>
+    </div>
+
+    <p class="muted" style="text-align:right;font-size:12px">
+        Checkout demonstrativo: nenhum pagamento será processado.
+    </p>
+
+</main>
+
+<!-- Newsletter -->
+<section class="newsletter">
+
+    <div class="eyebrow">UM TOQUE DE INSPIRAÇÃO</div>
+
+    <h2 class="page-title">
+        Receba novidades e ofertas
+    </h2>
+
+    <p class="muted">
+        Cadastre seu e-mail para descobrir lançamentos e fragrâncias especiais.
+    </p>
+
+    <form data-newsletter>
+        <input
+                type="email"
+                required
+                placeholder="Seu melhor e-mail"
+        >
+
+        <button class="btn">
+            QUERO RECEBER
+        </button>
+
+        <output></output>
+    </form>
+
+</section>
+
+<!-- Rodapé -->
+<footer class="footer">
+
+    <div class="footer-grid">
+
+        <div>
+            <a class="brand" href="index.html" style="color:white">
+                essenza<span>.</span>
+            </a>
+
+            <p>
+                Perfumes que traduzem momentos, memórias e personalidade.
+                Encontre a fragrância que conta a sua história.
+            </p>
+        </div>
+
+        <div>
+            <h4>EXPLORE</h4>
+            <a href="colecionadores.html">Todos os perfumes</a>
+            <a href="novidades.html">Lançamentos</a>
+            <a href="starwars.html">Guia olfativo</a>
+        </div>
+
+        <div>
+            <h4>ATENDIMENTO</h4>
+            <a href="contato.html">Fale conosco</a>
+            <a href="localizacao.html">Nossa localização</a>
+            <a href="conta.html">Minha conta</a>
+            <a href="carrinho.html">Minha sacola</a>
+        </div>
+
+        <div>
+            <h4>FALE COM A GENTE</h4>
+
+            <p>
+                contato@essenza.com.br<br>
+                Seg a sex, 9h às 18h<br>
+                Instagram: @essenza.perfumes
+            </p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 Essenza Perfumes · Projeto demonstrativo de loja virtual
+    </div>
+
+</footer>
+
+<!-- Notificação -->
+<div
+        id="toast"
+        class="notice hidden"
+        style="position:fixed;bottom:20px;right:20px;z-index:10;box-shadow:0 8px 30px #0002"
+></div>
+
+<!-- JavaScript -->
+<script src="js/app.js"></script>
+
+</body>
+</html>

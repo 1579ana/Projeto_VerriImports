@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Guia olfativo | VerriImports</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* Padroniza o espaço das fotos dos produtos */
+        .products .card .thumb {
+            width: 100%;
+            height: 260px; /* Altura fixa para todos os cards ficarem alinhados */
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f9f6f4;
+        }
+
+        /* Padroniza o tamanho e o corte/encaixe das imagens dos perfumes */
+        .products .card .thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Preenchimento uniforme */
+            object-position: center;
+            display: block;
+        }
+
+        /* Garante que a tag (MAIS VENDIDO, NOVO, etc.) continue por cima da foto */
+        .products .card .thumb .tag {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            z-index: 2;
+        }
+
+        /* Feedback visual para os cards clicáveis das famílias olfativas */
+        .guide-card {
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .guide-card:hover {
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- BARRA SUPERIOR -->
+<div class="topbar">
+    FRETE GRÁTIS A PARTIR DE R$ 299 · 5% OFF NA PRIMEIRA COMPRA
+</div>
+
+<!-- CABEÇALHO -->
+<header class="header">
+
+    <a class="brand" href="index.html">
+        VerriImports<span>.</span>
+    </a>
+
+    <form class="search" action="colecionadores.html">
+
+        <input
+                name="q"
+                placeholder="Busque sua próxima fragrância..."
+                aria-label="Buscar perfumes"
+        >
+
+    </form>
+
+    <div class="head-actions">
+
+        <a href="contato.html">
+            Atendimento
+        </a>
+
+        <a href="localizacao.html">
+            Loja
+        </a>
+
+        <a href="carrinho.html">
+            Sacola
+            <span data-cart-count>0</span>
+        </a>
+
+        <a href="conta.html">
+            Conta
+        </a>
+
+    </div>
+
+</header>
+
+<!-- MENU DE NAVEGAÇÃO -->
+<nav class="nav">
+
+    <a href="index.html">HOME</a>
+
+    <a class="active" href="starwars.html">
+        GUIA OLFATIVO
+    </a>
+
+    <a href="colecionadores.html">PERFUMES</a>
+
+    <a href="novidades.html">NOVIDADES</a>
+
+</nav>
+
+<!-- BENEFÍCIOS -->
+<div class="benefits">
+
+    <span>Curadoria especial</span>
+    <span>Pagamento seguro</span>
+    <span>Envio para todo o Brasil</span>
+    <span>Atendimento humanizado</span>
+
+</div>
+<div class="nav">
+    <span><a href="https://www.instagram.com/verriimports_/?utm_source=ig_web_button_share_sheet"><h2>@verriimports_</h2></h2></a> </span>
+</div>
+<!-- CONTEÚDO PRINCIPAL -->
+<main class="page-wrap">
+
+    <!-- INTRODUÇÃO -->
+    <div class="page-intro">
+
+        <div class="eyebrow">
+            DESCUBRA SEU CAMINHO
+        </div>
+
+        <h1 class="page-title">
+            Guia olfativo
+        </h1>
+
+        <p class="muted">
+            Não sabe por onde começar? Conte um pouquinho do que você
+            gosta e encontre fragrâncias para explorar.
+        </p>
+
+    </div>
+
+    <!-- QUESTIONÁRIO DE PERFUMES -->
+    <div class="form-card">
+
+        <form id="verri-scent-quiz">
+
+            <label for="family">
+                Qual estilo de aroma chama sua atenção?
+            </label>
+
+            <select id="family" name="family">
+
+                <option value="">Qualquer família</option>
+                <option value="Floral">Floral</option>
+                <option value="Doce">Doce</option>
+                <option value="Ambarado">Ambarado / Oriental</option>
+                <option value="Amadeirado">Amadeirado / Intenso</option>
+                <option value="Aquático">Aquático</option>
+                <option value="Frutado">Frutado</option>
+
+            </select>
+
+            <label for="type">
+                Para quem é o perfume?
+            </label>
+
+            <select id="type" name="type">
+
+                <option value="">Sem preferência</option>
+                <option value="Feminino">Feminino</option>
+                <option value="Masculino">Masculino</option>
+                <option value="Unissex">Unissex</option>
+
+            </select>
+
+            <button class="btn" type="submit">
+                DESCOBRIR FRAGRÂNCIAS
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- RESULTADO DO QUESTIONÁRIO (Inicia oculto e aparece ao descobrir fragrâncias) -->
+    <div id="verri-quiz-result" class="hidden" style="margin-top: 35px;">
+        <p id="quiz-feedback" class="muted" style="margin-bottom: 20px; font-weight: 500;"></p>
+
+        <div class="products" id="quiz-cards">
+
+            <!-- PERFUME 1 -->
+            <article class="card" data-family="Frutado" data-type="Feminino">
+                <div class="thumb">
+                    <span class="tag">MAIS VENDIDO</span>
+                    <img src="img/perfumes/sabah.png" alt="Al Wataniah Sabah Al Ward">
+                </div>
+                <div class="card-body">
+                    <h3>Al Wataniah Sabah Al Ward Eau de Parfum Feminino</h3>
+                    <p class="muted">Essenza · Frutado · Feminino</p>
+                    <p class="price">R$ 256,68</p>
+                    <button class="btn">ADICIONAR À SACOLA</button>
+                </div>
+            </article>
+
+            <!-- PERFUME 2 -->
+            <article class="card" data-family="Ambarado" data-type="Unissex">
+                <div class="thumb">
+                    <span class="tag">MAIS VENDIDO</span>
+                    <img src="img/perfumes/royal.png" alt="Orientica Royal Amber">
+                </div>
+                <div class="card-body">
+                    <h3>Orientica Royal Amber Eau de Parfum</h3>
+                    <p class="muted">Maison Élégance · Ambarado · Unissex</p>
+                    <p class="price">R$ 578,68</p>
+                    <button class="btn">ADICIONAR À SACOLA</button>
+                </div>
+            </article>
+
+            <!-- PERFUME 3 -->
+            <article class="card" data-family="Doce" data-type="Feminino">
+                <div class="thumb">
+                    <span class="tag">NOVO</span>
+                    <img src="img/perfumes/yara.png" alt="Lattafa Yara">
+                </div>
+                <div class="card-body">
+                    <h3>Lattafa Yara Eau de Parfum</h3>
+                    <p class="muted">Essenza · Doce · Feminino</p>
+                    <p class="price">R$ 366,90</p>
+                    <button class="btn">ADICIONAR À SACOLA</button>
+                </div>
+            </article>
+
+            <!-- PERFUME 4 -->
+            <article class="card" data-family="Aquático" data-type="Masculino">
+                <div class="thumb">
+                    <span class="tag">MAIS VENDIDO</span>
+                    <img src="img/perfumes/fak.png" alt="Lattafa Fakhar">
+                </div>
+                <div class="card-body">
+                    <h3>Lattafa Fakhar Eau de Parfum</h3>
+                    <p class="muted">Aurum · Aquático · Masculino</p>
+                    <p class="price">R$ 480,90</p>
+                    <button class="btn">ADICIONAR À SACOLA</button>
+                </div>
+            </article>
+
+            <!-- PERFUME 5 -->
+            <article class="card" data-family="Doce" data-type="Feminino">
+                <div class="thumb">
+                    <span class="tag">NOVO</span>
+                    <img src="img/perfumes/lataff.png" alt="Lattafa Afeef">
+                </div>
+                <div class="card-body">
+                    <h3>Lattafa Afeef Eau de Parfum</h3>
+                    <p class="muted">Essenza · Doce · Feminino</p>
+                    <p class="price">R$ 159,90</p>
+                    <button class="btn">ADICIONAR À SACOLA</button>
+                </div>
+            </article>
+
+            <!-- PERFUME 6 -->
+            <article class="card" data-family="Ambarado" data-type="Masculino">
+                <div class="thumb">
+                    <span class="tag">NOVO</span>
+                    <img src="img/perfumes/safeer.png" alt="Lattafa Al Noble Safeer">
+                </div>
+                <div class="card-body">
+                    <h3>Lattafa Al Noble Safeer Eau de Parfum</h3>
+                    <p class="muted">Lumière · Ambarado · Masculino</p>
+                    <p class="price">R$ 179,90</p>
+                    <button class="btn">ADICIONAR À SACOLA</button>
+                </div>
+            </article>
+
+            <!-- PERFUME 7 -->
+            <article class="card" data-family="Floral" data-type="Unissex">
+                <div class="thumb">
+                    <span class="tag">LANÇAMENTO</span>
+                    <img src="img/perfumes/amera.png" alt="Al Wataniah Ameerati">
+                </div>
+                <div class="card-body">
+                    <h3>Al Wataniah Ameerati Eau de Parfum</h3>
+                    <p class="muted">Lumière · Floral · Unissex</p>
+                    <p class="price">R$ 480,90</p>
+                    <button class="btn">ADICIONAR À SACOLA</button>
+                </div>
+            </article>
+
+            <!-- PERFUME 8 -->
+            <article class="card" data-family="Floral" data-type="Feminino">
+                <div class="thumb">
+                    <span class="tag">MAIS VENDIDO</span>
+                    <img src="img/perfumes/orient.png" alt="Orientica Royal Collection Noble">
+                </div>
+                <div class="card-body">
+                    <h3>Orientica Royal Collection Noble Eau de Parfum</h3>
+                    <p class="muted">Lumière · Floral · Feminino</p>
+                    <p class="price">R$ 1.058,00</p>
+                    <button class="btn">ADICIONAR À SACOLA</button>
+                </div>
+            </article>
+
+            <!-- PERFUME 9 -->
+            <article class="card" data-family="Amadeirado" data-type="Masculino">
+                <div class="thumb">
+                    <span class="tag">NOVO</span>
+                    <img src="img/perfumes/intense.png" alt="Al Wataniah Oud Mystery Intense">
+                </div>
+                <div class="card-body">
+                    <h3>Al Wataniah Oud Mystery Intense Eau de Parfum</h3>
+                    <p class="muted">Essenza · Amadeirado · Masculino</p>
+                    <p class="price">R$ 350,90</p>
+                    <button class="btn">ADICIONAR À SACOLA</button>
+                </div>
+            </article>
+
+            <!-- PERFUME 10 -->
+            <article class="card" data-family="Frutado" data-type="Masculino">
+                <div class="thumb">
+                    <span class="tag">CLÁSSICO</span>
+                    <img src="img/perfumes/dys.png" alt="Lattafa Dynasty">
+                </div>
+                <div class="card-body">
+                    <h3>Lattafa Dynasty Eau de Parfum</h3>
+                    <p class="muted">Essenza · Frutado · Masculino</p>
+                    <p class="price">R$ 458,16</p>
+                    <button class="btn">ADICIONAR À SACOLA</button>
+                </div>
+            </article>
+
+            <!-- PERFUME 11 -->
+            <article class="card" data-family="Ambarado" data-type="Unissex">
+                <div class="thumb">
+                    <span class="tag">CLÁSSICO</span>
+                    <img src="img/perfumes/habik.png" alt="Lattafa Habik">
+                </div>
+                <div class="card-body">
+                    <h3>Lattafa Habik Eau de Parfum</h3>
+                    <p class="muted">Maison Élégance · Ambarado · Unissex</p>
+                    <p class="price">R$ 578,68</p>
+                    <button class="btn">ADICIONAR À SACOLA</button>
+                </div>
+            </article>
+
+            <!-- PERFUME 12 -->
+            <article class="card" data-family="Floral" data-type="Feminino">
+                <div class="thumb">
+                    <span class="tag">MAIS VENDIDO</span>
+                    <img src="img/perfumes/fem.png" alt="Lattafa Habik Feminino">
+                </div>
+                <div class="card-body">
+                    <h3>Lattafa Habik Eau de Parfum</h3>
+                    <p class="muted">Lumière · Floral · Feminino</p>
+                    <p class="price">R$ 579,00</p>
+                    <button class="btn">ADICIONAR À SACOLA</button>
+                </div>
+            </article>
+
+        </div>
+    </div>
+
+    <!-- FAMÍLIAS OLFATIVAS (Clicáveis para explorar diretamente) -->
+    <section class="section">
+
+        <div class="section-head">
+
+            <div class="eyebrow">
+                UM PEQUENO MAPA DE AROMAS
+            </div>
+
+            <h2>
+                Conheça as famílias olfativas
+            </h2>
+
+        </div>
+
+        <div class="guide-grid">
+
+            <!-- FLORAL -->
+            <article class="guide-card" data-select-family="Floral">
+
+                <h3>Floral</h3>
+
+                <p class="muted">
+                    Delicado ou intenso, inspirado em flores como
+                    rosa, jasmim e peônia.
+                </p>
+
+            </article>
+
+            <!-- AMADEIRADO -->
+            <article class="guide-card" data-select-family="Amadeirado">
+
+                <h3>Amadeirado</h3>
+
+                <p class="muted">
+                    Notas quentes e elegantes, como sândalo,
+                    cedro e vetiver.
+                </p>
+
+            </article>
+
+            <!-- DOCE -->
+            <article class="guide-card" data-select-family="Doce">
+
+                <h3>Doce</h3>
+
+                <p class="muted">
+                    Aconchegante e envolvente, com baunilha,
+                    caramelo e frutas.
+                </p>
+
+            </article>
+
+            <!-- FRUTADO -->
+            <article class="guide-card" data-select-family="Frutado">
+
+                <h3>Frutado</h3>
+
+                <p class="muted">
+                    Vibrante e suculento, com notas frescas e
+                    adocicadas de frutas marcantes.
+                </p>
+
+            </article>
+
+            <!-- AQUÁTICO -->
+            <article class="guide-card" data-select-family="Aquático">
+
+                <h3>Aquático</h3>
+
+                <p class="muted">
+                    Leve e refrescante, com sensação de
+                    brisa e limpeza.
+                </p>
+
+            </article>
+
+            <!-- ORIENTAL -->
+            <article class="guide-card" data-select-family="Ambarado">
+
+                <h3>Oriental / Ambarado</h3>
+
+                <p class="muted">
+                    Marcante e sofisticado, com especiarias,
+                    âmbar e resinas.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+
+    <div class="eyebrow">
+        UM TOQUE DE INSPIRAÇÃO
+    </div>
+
+    <h2 class="page-title">
+        Receba novidades e ofertas
+    </h2>
+
+    <p class="muted">
+        Cadastre seu e-mail para descobrir lançamentos
+        e fragrâncias especiais.
+    </p>
+
+    <form data-newsletter>
+
+        <input
+                type="email"
+                required
+                placeholder="Seu melhor e-mail"
+        >
+
+        <button class="btn">
+            QUERO RECEBER
+        </button>
+
+        <output></output>
+
+    </form>
+
+</section>
+
+<!-- RODAPÉ -->
+<footer class="footer">
+
+    <div class="footer-grid">
+
+        <!-- SOBRE A LOJA -->
+        <div>
+
+            <a
+                    class="brand"
+                    href="index.html"
+                    style="color:white"
+            >
+                VerriImports<span>.</span>
+            </a>
+
+            <p>
+                Perfumes que traduzem momentos, memórias
+                e personalidade. Encontre a fragrância
+                que conta a sua história.
+            </p>
+
+        </div>
+
+        <!-- EXPLORAR -->
+        <div>
+
+            <h4>EXPLORE</h4>
+
+            <a href="colecionadores.html">
+                Todos os perfumes
+            </a>
+
+            <a href="novidades.html">
+                Lançamentos
+            </a>
+
+            <a href="starwars.html">
+                Guia olfativo
+            </a>
+
+        </div>
+
+        <!-- ATENDIMENTO -->
+        <div>
+
+            <h4>ATENDIMENTO</h4>
+
+            <a href="contato.html">
+                Fale conosco
+            </a>
+
+            <a href="localizacao.html">
+                Nossa localização
+            </a>
+
+            <a href="conta.html">
+                Minha conta
+            </a>
+
+            <a href="carrinho.html">
+                Minha sacola
+            </a>
+
+        </div>
+
+        <!-- CONTATO -->
+        <div>
+
+            <h4>FALE COM A GENTE</h4>
+
+            <p>
+                contato@verriimports.com.br<br>
+                Seg a sex, 9h às 18h<br>
+                Instagram: @verriimports.perfumes
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- DIREITOS AUTORAIS -->
+    <div class="copyright">
+
+        © 2026 VerriImports Perfumes · Projeto demonstrativo de loja virtual
+
+    </div>
+
+</footer>
+
+<!-- NOTIFICAÇÕES -->
+<div
+        id="toast"
+        class="notice hidden"
+        style="position:fixed;bottom:20px;right:20px;z-index:10;box-shadow:0 8px 30px #0002"
+></div>
+
+<!-- JAVASCRIPT -->
+<script src="js/app.js"></script>
+
+<!-- Script completo do Guia Olfativo -->
+<script>
+    (function () {
+        const quizForm = document.getElementById('verri-scent-quiz');
+        const familySelect = document.getElementById('family');
+        const typeSelect = document.getElementById('type');
+        const resultContainer = document.getElementById('verri-quiz-result');
+        const feedback = document.getElementById('quiz-feedback');
+        const cards = Array.from(document.querySelectorAll('#quiz-cards .card'));
+        const guideCards = document.querySelectorAll('.guide-card[data-select-family]');
+
+        function filterFragrances(shouldScroll) {
+            const selectedFamily = familySelect.value.trim().toLowerCase();
+            const selectedType = typeSelect.value.trim().toLowerCase();
+
+            let visibleCount = 0;
+
+            cards.forEach(card => {
+                const cardFamily = (card.dataset.family || '').trim().toLowerCase();
+                const cardType = (card.dataset.type || '').trim().toLowerCase();
+
+                const matchFamily = !selectedFamily || cardFamily === selectedFamily;
+                const matchType = !selectedType || cardType === selectedType;
+
+                if (matchFamily && matchType) {
+                    card.style.display = '';
+                    visibleCount++;
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            resultContainer.classList.remove('hidden');
+
+            if (visibleCount > 0) {
+                feedback.textContent = visibleCount === 1
+                    ? 'Encontramos 1 fragrância que combina com a sua escolha:'
+                    : `Encontramos ${visibleCount} fragrâncias que combinam com a sua escolha:`;
+            } else {
+                feedback.textContent = 'Nenhuma fragrância encontrada exatamente com essa combinação. Tente ampliar sua seleção.';
+            }
+
+            if (shouldScroll) {
+                resultContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        // Ao clicar em "DESCOBRIR FRAGRÂNCIAS"
+        quizForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            filterFragrances(true);
+        });
+
+        // Ao clicar em um dos cards de família olfativa lá embaixo
+        guideCards.forEach(card => {
+            card.addEventListener('click', function () {
+                const familyValue = this.getAttribute('data-select-family');
+                familySelect.value = familyValue;
+                typeSelect.value = '';
+                filterFragrances(true);
+            });
+        });
+    })();
+</script>
+
+</body>
+
+</html>

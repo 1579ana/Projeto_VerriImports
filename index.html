@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>VerriImports — Perfumes | VerriImports</title>
+    <link rel="stylesheet" href="css/style.css">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>VerriImports — Perfumes | VerriImports</title>
+        <link rel="stylesheet" href="css/style.css">
+
+        <style>
+            /* Padroniza o espaço das fotos dos produtos */
+            .products .card .thumb {
+                width: 100%;
+                height: 260px; /* Altura fixa para todos os cards ficarem alinhados */
+                position: relative;
+                overflow: hidden;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                background: #f9f6f4;
+            }
+
+            /* Padroniza o tamanho e o corte/encaixe das imagens dos perfumes */
+            .products .card .thumb img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover; /* Preenchimento uniforme (use 'contain' se não quiser cortar as bordas da foto) */
+                object-position: center;
+                display: block;
+            }
+
+            /* Garante que a tag (MAIS VENDIDO, NOVO, etc.) continue por cima da foto */
+            .products .card .thumb .tag {
+                position: absolute;
+                top: 12px;
+                left: 12px;
+                z-index: 2;
+            }
+
+            /* Padroniza a imagem da seção "Sobre a Essenza" */
+            .split img {
+                width: 100%;
+                height: 360px;
+                object-fit: cover;
+                object-position: center;
+                border-radius: 6px;
+                display: block;
+            }
+        </style>
+    </head>
+</head>
+
+<body>
+
+<div class="topbar">
+    FRETE GRÁTIS A PARTIR DE R$ 299 · 5% OFF NA PRIMEIRA COMPRA
+</div>
+
+<header class="header">
+
+    <a class="brand" href="index.html">
+        VerriImports<span>.</span>
+    </a>
+
+    <form class="search" action="colecionadores.html">
+        <input
+                name="q"
+                placeholder="Busque sua próxima fragrância..."
+                aria-label="Buscar perfumes"
+        >
+    </form>
+
+    <div class="head-actions">
+
+        <a href="contato.html">
+            Atendimento
+        </a>
+
+        <a href="localizacao.html">
+            Loja
+        </a>
+
+        <a href="carrinho.html">
+            Sacola
+            <span data-cart-count>0</span>
+        </a>
+
+        <a href="conta.html">
+            Conta
+        </a>
+
+    </div>
+
+</header>
+
+<nav class="nav">
+    <a class="active" href="index.html">HOME</a>
+    <a href="starwars.html">GUIA OLFATIVO</a>
+    <a href="colecionadores.html">PERFUMES</a>
+    <a href="novidades.html">NOVIDADES</a>
+</nav>
+
+<div class="benefits">
+    <span>Curadoria especial</span>
+    <span>Pagamento seguro</span>
+    <span>Envio para todo o Brasil</span>
+    <span>Atendimento humanizado</span>
+</div>
+<div class="nav">
+    <span><a href="https://www.instagram.com/verriimports_/?utm_source=ig_web_button_share_sheet"><h2>@verriimports_</h2></h2></a> </span>
+</div>
+
+<main>
+
+    <!-- BANNER PRINCIPAL -->
+    <section class="hero">
+
+        <div class="hero-copy">
+
+            <div class="eyebrow">
+                SUA MARCA, SUA ESSÊNCIA
+            </div>
+
+            <h1>
+                Uma fragrância.<br>
+                Mil possibilidades.
+            </h1>
+
+            <p>
+                Descubra perfumes que combinam com seu jeito de ser.
+                Uma seleção especial para transformar cada momento em memória.
+            </p>
+
+            <a class="btn" href="colecionadores.html">
+                ENCONTRE SEU PERFUME
+            </a>
+
+        </div>
+
+        <div class="hero-art">
+            <img
+                    src="img/banner1.jpg"
+                    alt="Frasco de perfume floral"
+            >
+        </div>
+
+    </section>
+
+    <!-- MARCAS -->
+    <section class="section">
+
+        <div class="section-head">
+
+            <div class="eyebrow">
+                MARCAS QUE INSPIRAM
+            </div>
+
+            <h2>Um universo de fragrâncias</h2>
+
+            <p>
+                Conheça marcas e criações selecionadas com carinho.
+            </p>
+
+        </div>
+
+        <div class="brand-row">
+
+            <div class="brand-tile">LATTAFA</div>
+            <div class="brand-tile">ARMAF</div>
+            <div class="brand-tile">AFNAN</div>
+            <div class="brand-tile">RASASI</div>
+            <div class="brand-tile">Al HARAMAIN</div>
+            <div class="brand-tile">SWISS ARABIAN</div>
+
+        </div>
+
+    </section>
+
+    <!-- MAIS VENDIDOS (AGORA COM IMAGENS NORMAIS NO HTML) -->
+    <section class="section" style="background:#f3ece7">
+
+        <div class="section-head">
+
+            <div class="eyebrow">
+                OS QUERIDINHOS
+            </div>
+
+            <h2>Mais vendidos</h2>
+
+            <p>
+                As fragrâncias que conquistaram nossos clientes.
+            </p>
+
+        </div>
+
+        <!-- Removido o id="best-sellers" para o JS não sobrescrever -->
+        <div class="products">
+
+            <!-- PRODUTO 1 -->
+            <article class="card">
+                <div class="thumb">
+                    <span class="tag">MAIS VENDIDO</span>
+                    <img src="img/perfumes/sabah.png" alt="All sabah">
+                </div>
+                <div class="card-body">
+                    <h3>Al Wataniah Sabah Al Ward Eau de Parfum Feminio</h3>
+                    <p class="muted">Essenza · Frutado · Feminino</p>
+                    <p class="price">R$ 256,68</p>
+                    <button class="btn">ADICIONAR À SACOLA</button>
+                </div>
+            </article>
+
+            <!-- PRODUTO 2 -->
+            <article class="card">
+                <div class="thumb">
+                    <span class="tag">CLÁSSICO</span>
+                    <img src="img/perfumes/royal.png" alt="Royal">
+                </div>
+                <div class="card-body">
+                    <h3>Orientica Royal Amber Eau de Parfum</h3>
+                    <p class="muted">Maison Élégance · Ambarado · Unissex</p>
+                    <p class="price">578,68</p>
+                    <button class="btn">ADICIONAR À SACOLA</button>
+                </div>
+            </article>
+
+            <!-- PRODUTO 3 -->
+            <article class="card">
+                <div class="thumb">
+                    <span class="tag">MAIS VENDIDO</span>
+                    <img src="img/perfumes/orient.png" alt="Orient">
+                </div>
+                <div class="card-body">
+                    <h3>Orientica Royal Collection Noble Eau de Parfum</h3>
+                    <p class="muted">Lumière · Floral · Feminino</p>
+                    <p class="price">R$  1.058,00</p>
+                    <button class="btn">ADICIONAR À SACOLA</button>
+                </div>
+            </article>
+
+            <!-- PRODUTO 4 -->
+            <article class="card">
+                <div class="thumb">
+                    <span class="tag">FAVORITO</span>
+                    <img src="img/perfumes/fak.png" alt="Ocean Blue">
+                </div>
+                <div class="card-body">
+                    <h3>Lattafa Fakhar Eau de Parfum</h3>
+                    <p class="muted">Aurum · Aquático · Masculino</p>
+                    <p class="price">R$ 480,90</p>
+                    <button class="btn">ADICIONAR À SACOLA</button>
+                </div>
+            </article>
+
+        </div>
+
+        <div style="text-align:center;margin-top:30px">
+
+            <a class="btn light" href="colecionadores.html">
+                VER TODOS OS PERFUMES
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- LANÇAMENTOS (AGORA COM IMAGENS NORMAIS NO HTML) -->
+    <section class="section">
+
+        <div class="section-head">
+
+            <div class="eyebrow">
+                ACABARAM DE CHEGAR
+            </div>
+
+            <h2>Lançamentos</h2>
+
+            <p>
+                Novas notas, novas histórias e descobertas.
+            </p>
+
+        </div>
+
+        <!-- Removido o id="new-arrivals" para o JS não sobrescrever -->
+        <div class="products">
+
+            <!-- PRODUTO 5 -->
+            <article class="card">
+                <div class="thumb">
+                    <span class="tag">NOVO</span>
+                    <img src="img/perfumes/lataff.png" alt="lataff">
+                </div>
+                <div class="card-body">
+                    <h3>Lataffa Afeef Eau de Parfum</h3>
+                    <p class="muted">Essenza · Doce · Feminino</p>
+                    <p class="price">R$ 159,90</p>
+                    <button class="btn">ADICIONAR À SACOLA</button>
+                </div>
+            </article>
+
+            <!-- PRODUTO 6 -->
+            <article class="card">
+                <div class="thumb">
+                    <span class="tag">NOVO</span>
+                    <img src="img/perfumes/safeer.png" alt="saffer">
+                </div>
+                <div class="card-body">
+                    <h3>Lattafa Al Noble Safeer Eau de Parfum </h3>
+                    <p class="muted">Lumière · Ambarado · Masculino</p>
+                    <p class="price">R$ 179,90</p>
+                    <button class="btn">ADICIONAR À SACOLA</button>
+                </div>
+            </article>
+
+            <!-- PRODUTO 7 -->
+            <article class="card">
+                <div class="thumb">
+                    <span class="tag">LANÇAMENTO</span>
+                    <img src="img/perfumes/all.png" alt="Al Dhahab">
+                </div>
+                <div class="card-body">
+                    <h3>Al Wataniah Bareeq Al Dhahab Eau de Parfum</h3>
+                    <p class="muted">Lumière · Floral · Unissex</p>
+                    <p class="price">R$ 219,90</p>
+                    <button class="btn">ADICIONAR À SACOLA</button>
+                </div>
+            </article>
+
+            <!-- PRODUTO 8 -->
+            <article class="card">
+                <div class="thumb">
+                    <span class="tag">NOVO</span>
+                    <img src="img/perfumes/intense.png" alt="Peony Dream">
+                </div>
+                <div class="card-body">
+                    <h3>Al Wataniah Oud Mystery Intense Eau de Parfum</h3>
+                    <p class="muted">Essenza · Intenso · Masculino</p>
+                    <p class="price">R$ 169,90</p>
+                    <button class="btn">ADICIONAR À SACOLA</button>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- SOBRE A LOJA -->
+    <section class="section" style="background:#eee2dc">
+
+        <div class="split">
+
+            <div>
+
+                <div class="eyebrow">
+                    SOBRE A ESSENZA
+                </div>
+
+                <h2>
+                    Mais do que perfume, uma forma de expressão.
+                </h2>
+
+                <p class="muted">
+                    A Essenza nasceu para aproximar pessoas de fragrâncias
+                    que despertam sensações. Nossa curadoria reúne perfumes
+                    para diferentes estilos, ocasiões e personalidades,
+                    sempre valorizando a experiência de escolher algo que
+                    tenha a sua cara.
+                </p>
+
+                <a class="btn" href="contato.html">
+                    CONHEÇA NOSSO ATENDIMENTO
+                </a>
+
+            </div>
+
+            <!-- IMAGEM DA 3ª FOTO TROCADA PARA A PASTA IMG -->
+            <img
+                    src="img/perfumes/amadeirado.png"
+                    alt="Frasco de perfume amadeirado"
+            >
+
+        </div>
+
+    </section>
+
+    <!-- FEEDBACK DOS CLIENTES -->
+    <section class="section">
+
+        <div class="section-head">
+
+            <div class="eyebrow">
+                QUEM JÁ ESCOLHEU
+            </div>
+
+            <h2>O que dizem nossos clientes</h2>
+
+        </div>
+
+        <div class="quote-grid">
+
+            <article class="quote">
+
+                <div class="stars">★★★★★</div>
+
+                “Encontrei uma fragrância que combina muito comigo.
+                A seleção é linda e o atendimento foi ótimo.”
+
+                <p>
+                    <strong>— Marina R.</strong>
+                </p>
+
+            </article>
+
+            <article class="quote">
+
+                <div class="stars">★★★★★</div>
+
+                “Adorei conhecer famílias olfativas diferentes.
+                A compra foi simples e a experiência muito especial.”
+
+                <p>
+                    <strong>— Lucas M.</strong>
+                </p>
+
+            </article>
+
+            <article class="quote">
+
+                <div class="stars">★★★★★</div>
+
+                “Os detalhes da loja são encantadores.
+                Já estou de olho no próximo perfume!”
+
+                <p>
+                    <strong>— Beatriz A.</strong>
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+
+    <div class="eyebrow">
+        UM TOQUE DE INSPIRAÇÃO
+    </div>
+
+    <h2 class="page-title">
+        Receba novidades e ofertas
+    </h2>
+
+    <p class="muted">
+        Cadastre seu e-mail para descobrir lançamentos e fragrâncias especiais.
+    </p>
+
+    <form data-newsletter>
+
+        <input
+                type="email"
+                required
+                placeholder="Seu melhor e-mail"
+        >
+
+        <button class="btn">
+            QUERO RECEBER
+        </button>
+
+        <output></output>
+
+    </form>
+
+</section>
+
+<!-- RODAPÉ -->
+<footer class="footer">
+
+    <div class="footer-grid">
+
+        <div>
+
+            <a
+                    class="brand"
+                    href="index.html"
+                    style="color:white"
+            >
+                essenza<span>.</span>
+            </a>
+
+            <p>
+                Perfumes que traduzem momentos, memórias e personalidade.
+                Encontre a fragrância que conta a sua história.
+            </p>
+
+        </div>
+
+        <div>
+
+            <h4>EXPLORE</h4>
+
+            <a href="colecionadores.html">
+                Todos os perfumes
+            </a>
+
+            <a href="novidades.html">
+                Lançamentos
+            </a>
+
+            <a href="starwars.html">
+                Guia olfativo
+            </a>
+
+        </div>
+
+        <div>
+
+            <h4>ATENDIMENTO</h4>
+
+            <a href="contato.html">
+                Fale conosco
+            </a>
+
+            <a href="localizacao.html">
+                Nossa localização
+            </a>
+
+            <a href="conta.html">
+                Minha conta
+            </a>
+
+            <a href="carrinho.html">
+                Minha sacola
+            </a>
+
+        </div>
+
+        <div>
+
+            <h4>FALE COM A GENTE</h4>
+
+            <p>
+                contato@essenza.com.br<br>
+                Seg a sex, 9h às 18h<br>
+                Instagram: @essenza.perfumes
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 VarriImports Perfumes · Projeto demonstrativo de loja virtual
+    </div>
+
+</footer>
+
+<div
+        id="toast"
+        class="notice hidden"
+        style="position:fixed;bottom:20px;right:20px;z-index:10;box-shadow:0 8px 30px #0002"
+></div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

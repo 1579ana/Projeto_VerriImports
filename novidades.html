@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Novidades | VerriImports</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* Padroniza o espaço das fotos dos produtos */
+        .products .card .thumb {
+            width: 100%;
+            height: 260px; /* Altura fixa para todos os cards ficarem alinhados */
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f9f6f4;
+        }
+
+        /* Padroniza o tamanho e o corte/encaixe das imagens dos perfumes */
+        .products .card .thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Preenchimento uniforme (use 'contain' se não quiser cortar as bordas da foto) */
+            object-position: center;
+            display: block;
+        }
+
+        /* Garante que a tag (MAIS VENDIDO, NOVO, etc.) continue por cima da foto */
+        .products .card .thumb .tag {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            z-index: 2;
+        }
+
+        /* Padroniza a imagem da seção "Destaque da Temporada" */
+        .split img {
+            width: 100%;
+            height: 360px;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 6px;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- BARRA SUPERIOR -->
+<div class="topbar">
+    FRETE GRÁTIS A PARTIR DE R$ 299 · 5% OFF NA PRIMEIRA COMPRA
+</div>
+
+<!-- CABEÇALHO -->
+<header class="header">
+
+    <a class="brand" href="index.html">
+        VerriImports<span>.</span>
+    </a>
+
+    <form class="search" action="colecionadores.html">
+        <input
+                name="q"
+                placeholder="Busque sua próxima fragrância..."
+                aria-label="Buscar perfumes"
+        >
+    </form>
+
+    <div class="head-actions">
+
+        <a href="contato.html">
+            Atendimento
+        </a>
+
+        <a href="localizacao.html">
+            Loja
+        </a>
+
+        <a href="carrinho.html">
+            Sacola
+            <span data-cart-count>0</span>
+        </a>
+
+        <a href="conta.html">
+            Conta
+        </a>
+
+    </div>
+
+</header>
+
+<!-- MENU DE NAVEGAÇÃO -->
+<nav class="nav">
+
+    <a href="index.html">HOME</a>
+    <a href="starwars.html">GUIA OLFATIVO</a>
+    <a href="colecionadores.html">PERFUMES</a>
+    <a class="active" href="novidades.html">NOVIDADES</a>
+
+</nav>
+
+<!-- BENEFÍCIOS -->
+<div class="benefits">
+
+    <span>Curadoria especial</span>
+    <span>Pagamento seguro</span>
+    <span>Envio para todo o Brasil</span>
+    <span>Atendimento humanizado</span>
+
+</div>
+<div class="nav">
+    <span><a href="https://www.instagram.com/verriimports_/?utm_source=ig_web_button_share_sheet"><h2>@verriimports_</h2></h2></a> </span>
+</div>
+<!-- CONTEÚDO PRINCIPAL -->
+<main class="page-wrap">
+
+    <!-- INTRODUÇÃO -->
+    <div class="page-intro">
+
+        <div class="eyebrow">
+            RECÉM-CHEGADOS NA VERRIIMPORTS
+        </div>
+
+        <h1 class="page-title">
+            Novidades & lançamentos
+        </h1>
+
+        <p class="muted">
+            Conheça as fragrâncias que acabaram de chegar à nossa coleção.
+        </p>
+
+    </div>
+
+    <!-- PRODUTOS RECÉM-LANÇADOS (Removido o id="new-arrivals" para o JS não sobrescrever) -->
+    <div class="products">
+
+        <!-- LANÇAMENTO 1 -->
+        <article class="card">
+            <div class="thumb">
+                <span class="tag">NOVO</span>
+                <img src="img/perfumes/lataff.png" alt="Lattafa Afeef">
+            </div>
+            <div class="card-body">
+                <h3>Lattafa Afeef Eau de Parfum</h3>
+                <p class="muted">Essenza · Doce · Feminino</p>
+                <p class="price">R$ 159,90</p>
+                <button class="btn">ADICIONAR À SACOLA</button>
+            </div>
+        </article>
+
+        <!-- LANÇAMENTO 2 -->
+        <article class="card">
+            <div class="thumb">
+                <span class="tag">NOVO</span>
+                <img src="img/perfumes/safeer.png" alt="Lattafa Al Noble Safeer">
+            </div>
+            <div class="card-body">
+                <h3>Lattafa Al Noble Safeer Eau de Parfum</h3>
+                <p class="muted">Lumière · Ambarado · Masculino</p>
+                <p class="price">R$ 179,90</p>
+                <button class="btn">ADICIONAR À SACOLA</button>
+            </div>
+        </article>
+
+        <!-- LANÇAMENTO 3 -->
+        <article class="card">
+            <div class="thumb">
+                <span class="tag">LANÇAMENTO</span>
+                <img src="img/perfumes/amera.png" alt="Al Wataniah Ameerati">
+            </div>
+            <div class="card-body">
+                <h3>Al Wataniah Ameerati Eau de Parfum</h3>
+                <p class="muted">Lumière · Floral · Unissex</p>
+                <p class="price">R$ 480,90</p>
+                <button class="btn">ADICIONAR À SACOLA</button>
+            </div>
+        </article>
+
+        <!-- LANÇAMENTO 4 -->
+        <article class="card">
+            <div class="thumb">
+                <span class="tag">NOVO</span>
+                <img src="img/perfumes/intense.png" alt="Al Wataniah Oud Mystery Intense">
+            </div>
+            <div class="card-body">
+                <h3>Al Wataniah Oud Mystery Intense Eau de Parfum</h3>
+                <p class="muted">Essenza · Intenso · Masculino</p>
+                <p class="price">R$ 350,90</p>
+                <button class="btn">ADICIONAR À SACOLA</button>
+            </div>
+        </article>
+
+    </div>
+
+    <!-- DESTAQUE DA TEMPORADA -->
+    <section class="section">
+
+        <div class="split">
+
+            <img
+                    src="img/perfumes/yara.png"
+                    alt="Lattafa Yara Eau de Parfum"
+            >
+
+            <div>
+
+                <div class="eyebrow">
+                    DESTAQUE DA TEMPORADA
+                </div>
+
+                <h2>
+                    Lattafa Yara Eau de Parfum
+                </h2>
+
+                <p class="muted">
+                    Uma fragrância doce, envolvente e sofisticada, perfeita para quem
+                    gosta de deixar uma presença delicada e marcante por onde passa.
+                </p>
+
+                <p class="price" style="margin-bottom: 18px;">
+                    R$ 366,90
+                </p>
+
+                <button class="btn">
+                    ADICIONAR À SACOLA
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+
+    <div class="eyebrow">
+        UM TOQUE DE INSPIRAÇÃO
+    </div>
+
+    <h2 class="page-title">
+        Receba novidades e ofertas
+    </h2>
+
+    <p class="muted">
+        Cadastre seu e-mail para descobrir lançamentos e fragrâncias especiais.
+    </p>
+
+    <form data-newsletter>
+
+        <input
+                type="email"
+                required
+                placeholder="Seu melhor e-mail"
+        >
+
+        <button class="btn">
+            QUERO RECEBER
+        </button>
+
+        <output></output>
+
+    </form>
+
+</section>
+
+<!-- RODAPÉ -->
+<footer class="footer">
+
+    <div class="footer-grid">
+
+        <!-- SOBRE A LOJA -->
+        <div>
+
+            <a
+                    class="brand"
+                    href="index.html"
+                    style="color:white"
+            >
+                VerriImports<span>.</span>
+            </a>
+
+            <p>
+                Perfumes que traduzem momentos, memórias e personalidade.
+                Encontre a fragrância que conta a sua história.
+            </p>
+
+        </div>
+
+        <!-- EXPLORAR -->
+        <div>
+
+            <h4>EXPLORE</h4>
+
+            <a href="colecionadores.html">
+                Todos os perfumes
+            </a>
+
+            <a href="novidades.html">
+                Lançamentos
+            </a>
+
+            <a href="starwars.html">
+                Guia olfativo
+            </a>
+
+        </div>
+
+        <!-- ATENDIMENTO -->
+        <div>
+
+            <h4>ATENDIMENTO</h4>
+
+            <a href="contato.html">
+                Fale conosco
+            </a>
+
+            <a href="localizacao.html">
+                Nossa localização
+            </a>
+
+            <a href="conta.html">
+                Minha conta
+            </a>
+
+            <a href="carrinho.html">
+                Minha sacola
+            </a>
+
+        </div>
+
+        <!-- CONTATO -->
+        <div>
+
+            <h4>FALE COM A GENTE</h4>
+
+            <p>
+                contato@verriimports.com.br<br>
+                Seg a sex, 9h às 18h<br>
+                Instagram: @verriimports.perfumes
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- DIREITOS AUTORAIS -->
+    <div class="copyright">
+        © 2026 VerriImports Perfumes · Projeto demonstrativo de loja virtual
+    </div>
+
+</footer>
+
+<!-- NOTIFICAÇÕES -->
+<div
+        id="toast"
+        class="notice hidden"
+        style="position:fixed;bottom:20px;right:20px;z-index:10;box-shadow:0 8px 30px #0002"
+></div>
+
+<!-- JAVASCRIPT -->
+<script src="js/app.js"></script>
+
+</body>
+
+</html>
